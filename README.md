@@ -92,6 +92,8 @@ This repository serves as a practical, hands-on portfolio of entry-level IT Supp
 
 * **Result:** Test page printed successfully, and the user confirmed that normal printing functionality has been restored. Ticket resolved.
 
+---
+
 * ### Ticket INC576398: Mobile Email Application Synchronization Failure
 
 * **User Issue:**
