@@ -91,3 +91,13 @@ This repository serves as a practical, hands-on portfolio of entry-level IT Supp
 * Completed the wizard to establish a direct TCP/IP port connection and successfully ran a test print page.
 
 * **Result:** Test page printed successfully, and the user confirmed that normal printing functionality has been restored. Ticket resolved.
+
+* ### Ticket INC576398: Mobile Email Application Synchronization Failure
+
+* **User Issue:**
+A user reported an inability to access their corporate email account via the native mobile application on their smartphone. The user was unable to send or receive messages.
+
+### Troubleshooting Methodology
+1. **Scope Isolation**: Verified whether the issue persisted across platforms by confirming the user could successfully access their account via webmail and a desktop client. Confirming webmail access isolated the fault to the local mobile device configuration.
+2. **Application Reset**: Instructed the user to completely uninstall the email application to clear corrupted cache and preferences.
+3. **Reinstallation**: Guided the user through downloading a fresh installation of the official client from the respective app store, followed by re-entering their credentials.
